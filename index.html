@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AMuseic: Apple Music on desktop. native, so fast.</title>
+<meta name="description" content="A free Apple Music app for Mac, Windows, and Linux. Dolby Atmos with HDMI passthrough, word-by-word lyrics, and a Sing mode for singing along.">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#"><img src="app-icon.svg" width="36" height="36" alt=""><b>AMuseic</b></a>
+<ul><li><a href="#dolby">Dolby</a></li><li><a href="#why">Why AMuseic</a></li><li><a href="#sing">Sing</a></li><li><a href="#lyrics">Lyrics</a></li><li><a href="#faq">FAQ</a></li><li><a href="#download">Download</a></li></ul></div></nav>
+<main>
+<section class="hero" data-art="chill">
+<div class="wrap">
+<h1>Apple Music on desktop,<br>with Dolby and karaoke.</h1>
+<p class="lead">AMuseic is a free Apple Music Client app for Mac, Windows, and Linux. Native, so fast, follow lyrics word by word, and turn down the singer to sing along.</p>
+<div class="acts"><a class="cta" href="#download">Download free</a></div>
+<small>Needs an Apple Music subscription.</small>
+<img class="shot" src="img/home.webp" width="1800" height="1068" fetchpriority="high" decoding="async" alt="AMuseic Home page with recommendations, recently played albums, and the mini player">
+</div>
+</section>
+
+<section class="dolby" id="dolby" data-art="newtrick">
+<div class="wrap">
+<div class="grid">
+<div>
+<h2>Dolby Atmos, all the way to your speakers.</h2>
+<p class="lead" style="margin-top:24px">Send Dolby audio straight to your TV or AV receiver over HDMI or S/PDIF, so your receiver decodes the signal itself. Turn it on with one toggle in Settings.</p>
+<p class="lead">Not every setup can do that. When yours can’t, AMuseic plays Dolby Atmos with software playback instead.</p>
+<p class="fine">Passthrough needs a device, a connection, and a TV or receiver that support Dolby. It’s new, so if it misbehaves on your hardware, turn the toggle off and let us know on GitHub.</p>
+</div>
+<img class="shot" src="img/queue.webp" width="1800" height="1068" loading="lazy" decoding="async" alt="The AMuseic player showing the Dolby Atmos badge and the up next queue">
+</div>
+<div class="flow">
+<div class="line"><h3>Your setup supports Dolby</h3><div class="path"><span>AMuseic</span><i></i><span class="on">HDMI or S/PDIF passthrough</span><i></i><span>TV or AV receiver</span></div></div>
+<div class="line"><h3>Your setup doesn’t</h3><div class="path"><span>AMuseic</span><i></i><span class="on">Software playback</span><i></i><span>Speakers or headphones</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="why" id="why" data-art="jennie">
+<div class="wrap">
+<h2>Why people choose AMuseic.</h2>
+<div class="pts">
+<div class="pt"><h3>Dolby Atmos with HDMI passthrough</h3><p>Send Dolby audio to your TV or receiver over HDMI or S/PDIF when your setup supports it, and fall back to software playback when it doesn’t.</p></div>
+<div class="pt"><h3>Karaoke on desktop</h3><p>Apple’s Sing feature only exists on iPhone, iPad, and Apple TV. AMuseic brings the same idea to Mac, Windows, and Linux.</p></div>
+<div class="pt"><h3>Linux support</h3><p>Apple doesn’t make an Apple Music app for Linux. AMuseic runs on it.</p></div>
+<div class="pt"><h3>Free and open source</h3><p>No cost, and the code is open under Apache 2.0. Some alternatives charge for access or keep their code closed.</p></div>
+<div class="pt"><h3>A real desktop app</h3><p>Built with Rust and Qt as a native app, not a web page in a wrapper. It looks and feels like Apple Music.</p></div>
+<div class="pt"><h3>Lyrics from more places</h3><p>Word-by-word lyrics, translation, and romanization, plus external and community lyrics when Apple’s aren’t enough.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sing" id="sing" data-art="gasolina">
+<div class="wrap grid">
+<div>
+<h2>Sing along to your favorite songs.</h2>
+<p class="lead">Slide the vocal control to turn down the singer, then follow lyrics that light up word by word. Just play the song. No special karaoke version needed.</p>
+<ol>
+<li><b>Turn on Sing Mode</b> in Settings, under Playback.</li>
+<li><b>Wait a moment</b> while the model downloads. It only happens once.</li>
+<li><b>Play a song, open lyrics,</b> and lower the vocals.</li>
+</ol>
+<p class="small">Vocals are turned down, not always removed. Results depend on the song. Processing runs on your computer, using your GPU or CPU, or the Neural Engine on Mac.</p>
+</div>
+<img class="shot" src="img/sing-lyrics.webp" width="1800" height="1068" loading="lazy" decoding="async" alt="Lyrics view with translation and the Sing vocal control, playing Gasolina">
+</div>
+</section>
+
+<section class="lirik" id="lyrics" data-art="jennie">
+<div class="wrap grid">
+<div>
+<h2>Lyrics that light up word by word.</h2>
+<p class="lead" style="margin-top:24px">Follow the song without losing your place. For songs in another language, show the translation and the romanized text.</p>
+<p class="lead" style="margin-top:18px">Missing lyrics, or want another version? Pull them from other sources.</p>
+<dl class="srcs"><dt>External lyrics</dt><dd>LRC.red, and Lyrics+ (QQ and more)</dd><dt>Community lyrics</dt><dd>Unison (BetterLyrics) and LRCLIB</dd></dl>
+<p class="note">Fetched lyrics are cached on your computer. Text size and how blurred the other lines are can be changed in Settings.</p>
+</div>
+<img class="shot" src="img/artist-lyrics.webp" width="1800" height="1068" loading="lazy" decoding="async" alt="Jennie’s artist page with synced lyrics on the right">
+</div>
+</section>
+
+<section class="play" id="play" data-art="newtrick">
+<div class="wrap">
+<h2>Everything you need to listen.</h2>
+<div class="shots">
+<img class="shot" src="img/music-video.webp" width="1800" height="1068" loading="lazy" decoding="async" alt="Music video player with 30 second skip buttons">
+</div>
+<div class="rows">
+<div class="row"><h3>Ten-band equalizer</h3><p>Shape the bass and treble your way, or pick a preset like Bass Booster or Classical.</p></div>
+<div class="row"><h3>Smooth transitions</h3><p>Play with no gap between songs, or with a crossfade.</p></div>
+<div class="row"><h3>A queue you control</h3><p>Arrange what plays next, and turn on AutoPlay to keep the music going.</p></div>
+<div class="row"><h3>Three ways to play</h3><p>A mini player that can stay on top of other windows, a full-screen player, and music videos.</p></div>
+<div class="row"><h3>Your library</h3><p>Songs, albums, artists, and playlists sit in the sidebar. Pin the ones you open most.</p></div>
+<div class="row"><h3>Themes and languages</h3><p>Light, dark, or automatic appearance, accent colors, and 40 interface languages.</p></div>
+</div>
+<div class="keys"><span><kbd>Space</kbd>play or pause</span><span><kbd>L</kbd>lyrics</span><span><kbd>Q</kbd>up next</span><span><kbd>F</kbd>full screen</span><span><kbd>M</kbd>mute</span></div>
+</div>
+</section>
+
+<section class="faq" id="faq" data-art="gasolina">
+<div class="wrap">
+<h2>Frequently asked questions.</h2>
+<details><summary>Is AMuseic official?</summary><p>No. AMuseic is a community project and isn’t affiliated with Apple. You still sign in with your Apple account, and you need an active Apple Music subscription to play songs.</p></details>
+<details><summary>Is it safe for my account?</summary><p>So far, no account problems have been reported. You sign in through an authorization window, and playback still uses your own subscription. That said, using a third-party app may go against Apple’s terms of service, and Apple can limit accounts at its discretion. We can’t promise it will never happen, so use AMuseic at your own discretion.</p></details>
+<details><summary>Will Dolby Atmos work on my setup?</summary><p>If your device, connection, and TV or receiver all support Dolby, turn on Dolby passthrough in Settings and AMuseic sends the signal through over HDMI or S/PDIF. If any of them doesn’t, AMuseic uses software playback instead. Passthrough is new, so please report anything odd on GitHub.</p></details>
+<details><summary>Where do the lyrics come from?</summary><p>Apple’s own lyrics, with word-by-word timing. You can also add external providers (LRC.red and Lyrics+) and community sources (Unison and LRCLIB), and AMuseic caches what it fetches.</p></details>
+<details><summary>Is there Lossless quality?</summary><p>Not yet. Because of DRM restrictions, lossless only plays the first 10 seconds of a song. Right now AAC and Spatial Audio (Dolby Atmos) work.</p></details>
+<details><summary>Does Sing Mode remove vocals completely?</summary><p>Not always. It turns the vocals down, and how well that works depends on the song and its mix.</p></details>
+<details><summary>How much does it cost?</summary><p>AMuseic is free and open source. The only cost is your own Apple Music subscription.</p></details>
+<details><summary>Why it better than another client?</summary><p>Another client just wrap their apps to electron, or maybe running web technologies on the background. but AMuseic rewrite them to fully to native Rust</p></details>
+</div>
+</section>
+
+<section class="get" id="download">
+<div class="wrap">
+<img class="mark" src="app-icon.svg" width="96" height="96" alt="AMuseic app icon">
+<h2>Download AMuseic.</h2>
+<p class="lead">Free for Mac, Windows, and Linux.</p>
+<ul class="files">
+<li><b>Mac</b><span>macOS 13 or later, Apple silicon (arm64)</span></li>
+<li><b>Windows</b><span>64-bit Windows (x64)</span></li>
+<li><b>Linux</b><span>64-bit Linux (x86_64)</span></li>
+</ul>
+<div class="acts"><a class="cta" href="https://github.com/ibratabian17/amuseic/releases">Open the downloads page</a><a class="txt" href="https://github.com/ibratabian17/amuseic/releases/tag/nightly">Try the nightly build</a></div>
+<details><summary>Build from source</summary>
+<p class="src" style="margin-top:0">You need Rust, Qt 6.7 or later, and a C++17 compiler. On macOS or Linux:</p>
+<pre>./build.sh doctor
+./build.sh build --release
+./build.sh bundle --release</pre></details>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<p>AMuseic is made by <a href="https://github.com/ibratabian17">ibratabian17</a> under the <a href="https://github.com/ibratabian17/amuseic/blob/main/LICENSE">Apache 2.0 license</a>. <a href="https://github.com/ibratabian17/amuseic">Source code on GitHub</a>.</p>
+<p>This site isn’t affiliated with Apple Inc. Apple Music and related marks belong to Apple Inc. Dolby and Dolby Atmos are trademarks of Dolby Laboratories.</p>
+</div></footer>
+<script src="js/setup.js"></script>
+<script src="js/dynamicBkg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
