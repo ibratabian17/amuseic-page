@@ -121,3 +121,18 @@ details p{padding:0 0 26px;color:var(--mut);font-size:18px;max-width:38em}
 .srcs dt{font-weight:500}
 .srcs dd{margin:0;color:var(--mut)}
 @media(max-width:860px){.srcs{grid-template-columns:1fr;gap:2px}.srcs dd{margin-bottom:12px}}
+
+/* Themes */
+.themes{padding:110px 0 40px}
+.themes .pair{margin-top:64px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;align-items:start}
+.themes figure{margin:0}
+.themes figcaption{margin-top:20px;padding:0 4px}
+.themes figcaption h3{font-size:20px}
+.themes figcaption p{margin-top:6px;color:var(--mut);font-size:16px;max-width:28em}
+.themes .note{margin-top:48px;font-size:15px;color:var(--mut);max-width:42em}
+@media(max-width:860px){.themes{padding-top:100px}.themes .pair{grid-template-columns:1fr;margin-top:48px}}
+
+/* The lyrics screenshot bleeds past the wrap using 100vw, which includes the scrollbar and
+   would otherwise cause sideways page scroll. Clip it at the section edge. */
+.lirik{overflow-x:clip}
+body{overflow-x:clip}

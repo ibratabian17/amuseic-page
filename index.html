@@ -4,7 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AMuseic: Apple Music on desktop. Native, fast.</title>
-<meta name="description" content="A free, native Apple Music client for Mac, Windows, and Linux. Dolby Atmos with HDMI passthrough, Lossless via Wrapper, Google Cast &amp; AirPlay, word-by-word lyrics, and Sing Mode.">
+<meta name="description" content="A free, native Apple Music client for Mac, Windows, and Linux. Lossless and Dolby Atmos, Google Cast &amp; AirPlay, word-by-word lyrics, custom themes, and Sing Mode.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://amuseic.prjktla.my.id/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AMuseic">
+<meta property="og:title" content="AMuseic: Apple Music on desktop. Native, fast.">
+<meta property="og:description" content="A free Apple Music client for Mac, Windows, and Linux. Lossless, Dolby Atmos, word-by-word lyrics, casting, themes, and Sing Mode.">
+<meta property="og:url" content="https://amuseic.prjktla.my.id/">
+<meta property="og:image" content="https://amuseic.prjktla.my.id/img/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AMuseic Home page with a synced lyrics panel and the floating player bar">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AMuseic: Apple Music on desktop. Native, fast.">
+<meta name="twitter:description" content="A free Apple Music client for Mac, Windows, and Linux. Lossless, Dolby Atmos, word-by-word lyrics, casting, themes, and Sing Mode.">
+<meta name="twitter:image" content="https://amuseic.prjktla.my.id/img/og-image.png">
 <link rel="icon" href="app-icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,15 +29,15 @@
 </head>
 <body>
 <nav><div class="wrap"><a class="brand" href="#"><img src="app-icon.svg" width="36" height="36" alt=""><b>AMuseic</b></a>
-<ul><li><a href="#dolby">Dolby</a></li><li><a href="#why">Why AMuseic</a></li><li><a href="#sing">Sing</a></li><li><a href="#lyrics">Lyrics</a></li><li><a href="#faq">FAQ</a></li><li><a href="#download">Download</a></li></ul></div></nav>
+<ul><li><a href="#dolby">Dolby</a></li><li><a href="#why">Why AMuseic</a></li><li><a href="#sing">Sing</a></li><li><a href="#lyrics">Lyrics</a></li><li><a href="#themes">Themes</a></li><li><a href="#faq">FAQ</a></li><li><a href="#download">Download</a></li></ul></div></nav>
 <main>
 <section class="hero" data-art="chill">
 <div class="wrap">
-<h1>Apple Music on desktop,<br>with Dolby and karaoke.</h1>
-<p class="lead">AMuseic is a free Apple Music client for Mac, Windows, and Linux. Native and fast—follow lyrics word by word, cast to your speakers, and turn down the singer to sing along.</p>
+<h1>Apple Music on desktop,<br>with Lossless, Dolby and karaoke.</h1>
+<p class="lead">AMuseic is a free Apple Music client for Mac, Windows, and Linux. Native and fast—play Lossless and Dolby Atmos, follow lyrics word by word, cast to your speakers, and turn down the singer to sing along.</p>
 <div class="acts"><a class="cta" href="#download">Download free</a></div>
 <small>Needs an Apple Music subscription. Supports macOS, Windows, and Linux (x64 &amp; ARM64).</small>
-<img class="shot" src="img/home.webp" width="1800" height="1068" fetchpriority="high" decoding="async" alt="AMuseic Home page with recommendations, recently played albums, and the floating player bar">
+<img class="shot" src="img/hero-home.webp" width="1800" height="1067" fetchpriority="high" decoding="async" alt="AMuseic Home page with Top Picks, Recently Played albums, a blurred synced lyrics panel on the right, and the floating player bar">
 </div>
 </section>
 
@@ -29,12 +45,13 @@
 <div class="wrap">
 <div class="grid">
 <div>
-<h2>Dolby Atmos, all the way to your speakers.</h2>
+<h2>Dolby Atmos and Lossless, all the way to your speakers.</h2>
 <p class="lead" style="margin-top:24px">Send Dolby audio (AC-3 / E-AC-3) straight to your TV or AV receiver over HDMI or S/PDIF, so your receiver decodes the signal itself. Turn it on with one toggle in Settings.</p>
-<p class="lead">Not every setup can do that. When yours can’t, AMuseic plays Dolby Atmos with software playback instead—and supports Lossless &amp; Hi-Res Lossless when connected to the Apple Music Android Wrapper.</p>
+<p class="lead">Not every setup can do that. When yours can’t, AMuseic plays Dolby Atmos with software playback instead. Sign in with your Apple Account and turn on Lossless or Hi-Res Lossless in Settings → Playback.</p>
+<p class="lead">Click the format badge in the fullscreen player to see the exact stream, like 16-bit/44.1 kHz ALAC, and jump straight to Audio Quality Settings.</p>
 <p class="fine">Passthrough needs a device, a connection, and a TV or receiver that support Dolby. If it misbehaves on your hardware, turn the toggle off and let us know on GitHub.</p>
 </div>
-<img class="shot" src="img/dolby-fullscreen.webp" width="1024" height="604" loading="lazy" decoding="async" alt="AMuseic fullscreen player showing the Dolby Atmos badge, ambient artwork backdrop, and cast controls">
+<img class="shot" src="img/dolby-atmos.webp" width="1800" height="1067" loading="lazy" decoding="async" alt="AMuseic fullscreen player with a Dolby Atmos badge under the progress bar, an artwork-tinted backdrop, and lyrics, cast, and queue buttons">
 </div>
 <div class="flow">
 <div class="line"><h3>Your setup supports Dolby</h3><div class="path"><span>AMuseic</span><i></i><span class="on">HDMI or S/PDIF passthrough</span><i></i><span>TV or AV receiver</span></div></div>
@@ -47,7 +64,7 @@
 <div class="wrap">
 <h2>Why people choose AMuseic.</h2>
 <div class="pts">
-<div class="pt"><h3>Dolby Atmos &amp; Lossless</h3><p>Send Dolby audio to your TV or receiver over HDMI or S/PDIF, fall back to software playback, and unlock Lossless &amp; Hi-Res Lossless via the Apple Music Android Wrapper.</p></div>
+<div class="pt"><h3>Dolby Atmos &amp; Lossless</h3><p>Native Lossless and Hi-Res Lossless when you sign in with your Apple Account. Send Dolby audio to your TV or receiver over HDMI or S/PDIF, or fall back to software playback.</p></div>
 <div class="pt"><h3>Karaoke on desktop</h3><p>Apple’s Sing feature only exists on iPhone, iPad, and Apple TV. AMuseic brings vocal reduction to Mac, Windows, and Linux with selectable HTDemucs and UVR-MDX-NET models.</p></div>
 <div class="pt"><h3>Cast to speakers &amp; TVs</h3><p>Stream over your local network to Google Cast (Chromecast), AirPlay, and DLNA / UPnP speakers and TVs directly from the player bar.</p></div>
 <div class="pt"><h3>Built for Mac, Windows &amp; Linux</h3><p>Official prebuilt bundles for macOS (Apple Silicon &amp; Intel), Windows (x64 &amp; ARM64), and Linux (x86_64 &amp; aarch64)—including Linux where Apple has no native app.</p></div>
@@ -86,7 +103,19 @@
 </dl>
 <p class="note">Fetched lyrics and translations are cached locally. Font size and inactive line blur can be customized in Settings.</p>
 </div>
-<img class="shot" src="img/lyrics-translation.webp" width="1024" height="604" loading="lazy" decoding="async" alt="AMuseic light mode showing the New page alongside frosted synced lyrics with live translation">
+<img class="shot" src="img/lyrics-lossless.webp" width="1800" height="1067" loading="lazy" decoding="async" alt="AMuseic fullscreen lyrics with the current word highlighted, translate and Sing buttons in the corner, and the Lossless quality popover open">
+</div>
+</section>
+
+<section class="themes" id="themes" data-art="chill">
+<div class="wrap">
+<h2>Make it look like yours.</h2>
+<p class="lead" style="margin-top:24px">AMuseic ships with three looks and a CSS theme engine. Pick one in Settings → Appearance, or install a community theme from GitHub in one click.</p>
+<div class="pair">
+<figure><img class="shot" src="img/theme-retro.webp" width="1800" height="1067" loading="lazy" decoding="async" alt="AMuseic Retro theme with the transport bar docked at the top of the window and a synced lyrics panel on the right"><figcaption><h3>Retro</h3><p>A classic desktop player layout with a top-docked transport bar. Choose Classic Metal, Aqua Blue, or Dark Graphite.</p></figcaption></figure>
+<figure><img class="shot" src="img/theme-material-you.webp" width="1800" height="1067" loading="lazy" decoding="async" alt="AMuseic Material You 3 Expressive theme with a teal tonal palette, pill-shaped sidebar selection, and a floating player bar"><figcaption><h3>Material You 3 Expressive</h3><p>Tonal surfaces, pill shapes, and four palettes: Expressive Violet, Vibrant Coral, Botanical Sage, and Ocean Cyan.</p></figcaption></figure>
+</div>
+<p class="note">The default theme has the floating glass player bar and a translucent sidebar. Themes are plain CSS files in your themes folder, so you can edit them and reload without restarting. Accent color, contrast, and motion settings work with every theme.</p>
 </div>
 </section>
 
@@ -94,15 +123,15 @@
 <div class="wrap">
 <h2>Everything you need to listen.</h2>
 <div class="shots">
-<img class="shot" src="img/artist-dark.webp" width="1024" height="604" loading="lazy" decoding="async" alt="AMuseic dark mode showing a full-bleed artist page, Concerts and Downloaded library items, and the glass player bar">
+<img class="shot" src="img/artist-page.webp" width="1800" height="1067" loading="lazy" decoding="async" alt="AMuseic artist page with a full-bleed video header, Upcoming Concerts, Latest Release, Top Songs, and the floating player bar">
 </div>
 <div class="rows">
 <div class="row"><h3>Cast to any room</h3><p>Stream to Google Cast (Chromecast), AirPlay, and DLNA / UPnP devices right from the player bar.</p></div>
 <div class="row"><h3>Offline downloads &amp; caching</h3><p>Download tracks for offline listening and keep playback snappy with encrypted song caching and local animated artwork caching.</p></div>
 <div class="row"><h3>Ten-band equalizer &amp; transitions</h3><p>Shape the bass and treble with presets, Sound Check, gapless playback, and smooth crossfade.</p></div>
-<div class="row"><h3>Discord, Last.fm &amp; Wrapper</h3><p>Show what’s playing with customizable Discord Rich Presence, scrobble to Last.fm, and connect the Android Wrapper for Lossless.</p></div>
+<div class="row"><h3>Discord &amp; Last.fm</h3><p>Show what’s playing with customizable Discord Rich Presence, and scrobble to Last.fm with your own threshold.</p></div>
 <div class="row"><h3>Three ways to play</h3><p>A compact, always-on-top MiniPlayer with Lyrics &amp; Up Next, a full-screen player, and music videos.</p></div>
-<div class="row"><h3>Library, Concerts &amp; 40 languages</h3><p>Browse Concerts, Made for You, Pins, and playlists in light, dark, or automatic themes across 40 interface locales.</p></div>
+<div class="row"><h3>Library, Concerts &amp; 40 languages</h3><p>Browse Concerts, Made for You, Pins, and playlists across 40 interface locales, with light, dark, or automatic appearance.</p></div>
 </div>
 <div class="keys"><span><kbd>Space</kbd>play or pause</span><span><kbd>L</kbd>lyrics</span><span><kbd>Q</kbd>up next</span><span><kbd>F</kbd>full screen</span><span><kbd>M</kbd>mute</span></div>
 </div>
@@ -114,7 +143,8 @@
 <details><summary>Is AMuseic official?</summary><p>No. AMuseic is a community project and isn’t affiliated with Apple. You still sign in with your Apple account, and you need an active Apple Music subscription to play songs.</p></details>
 <details><summary>Is it safe for my account?</summary><p>So far, no account problems have been reported. You sign in through an authorization window, and playback still uses your own subscription. That said, using a third-party app may go against Apple’s terms of service, and Apple can limit accounts at its discretion. We can’t promise it will never happen, so use AMuseic at your own discretion.</p></details>
 <details><summary>Will Dolby Atmos work on my setup?</summary><p>If your device, connection, and TV or receiver all support Dolby, turn on Dolby passthrough in Settings and AMuseic sends the signal through over HDMI or S/PDIF. If any of them doesn’t, AMuseic uses software playback instead. Passthrough is still evolving, so please report anything odd on GitHub.</p></details>
-<details><summary>Is there Lossless quality?</summary><p>Yes—Lossless and Hi-Res Lossless playback are supported by connecting AMuseic to the <a href="https://github.com/SyngUp/wrapper">Apple Music Android Wrapper</a> in Settings → Integrations (needed because the web API lacks lossless DRM). Standard AAC and Spatial Audio (Dolby Atmos) work out of the box.</p></details>
+<details><summary>Is there Lossless quality?</summary><p>Yes. Sign in with your Apple Account, the default method, and turn on Lossless or Hi-Res Lossless in Settings → Playback. If you sign in through Apple Music Web instead, Lossless needs the optional <a href="https://github.com/SyngUp/wrapper">Apple Music Android Wrapper</a> in Settings → Integrations. Dolby Atmos works with both sign-in methods. Updating from an older version? Sign out and back in to use Apple Account sign-in. Availability still depends on the track, your account, and your region.</p></details>
+<details><summary>Can I change how AMuseic looks?</summary><p>Yes. Choose light, dark, or automatic appearance and an accent color, then pick a built-in theme (Default, Retro, or Material You 3 Expressive) or install a community theme from GitHub in Settings → Appearance. You can also write your own with CSS.</p></details>
 <details><summary>Where do the lyrics come from?</summary><p>Apple’s own lyrics, with word-by-word timing, rendered with your choice of YouLyPlus or yourLyrics. You can also enable external providers (LRC.red and Lyrics+), community sources (Unison and LRCLIB), offline romanization, and translation via Google Translate, Gemini AI, OpenRouter, or DeepL.</p></details>
 <details><summary>Does Sing Mode remove vocals completely?</summary><p>Not always. It uses local HTDemucs or UVR-MDX-NET models to turn the vocals down, and how clean that sounds depends on the song and its mix.</p></details>
 <details><summary>How much does it cost?</summary><p>AMuseic is free and open source. The only cost is your own Apple Music subscription.</p></details>
@@ -134,7 +164,7 @@
 </ul>
 <div class="acts"><a class="cta" href="https://github.com/ibratabian17/amuseic/releases">Open the downloads page</a><a class="txt" href="https://github.com/ibratabian17/amuseic/releases/tag/nightly">Try the nightly build</a></div>
 <details><summary>Build from source</summary>
-<p class="src" style="margin-top:0">Requires Rust (2024 edition), Qt 6.7+ (6.12 recommended with Multimedia, SVG, and Shader Tools), and a C++17 compiler. See <a href="https://github.com/ibratabian17/amuseic/blob/main/docs/installation.md">docs/installation.md</a> for per-platform dependencies.</p>
+<p class="src" style="margin-top:0">Requires Rust (2024 edition), Qt 6.7+ (6.12 recommended with Multimedia, SVG, and Shader Tools), CMake 3.24+, and a C++20 compiler. See <a href="https://github.com/ibratabian17/amuseic/blob/main/docs/installation.md">docs/installation.md</a> for per-platform dependencies.</p>
 <p class="src" style="margin-top:16px;margin-bottom:8px"><b>macOS &amp; Linux:</b></p>
 <pre>./build.sh doctor
 ./build.sh build --release
